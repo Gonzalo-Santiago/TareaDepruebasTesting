@@ -6,6 +6,9 @@ import { Link } from 'react-router-dom';
 const Header = () => {
     return (
         <header className="app-header">
+
+
+
             <div className="header-left">
                 <img src="logo1.png" alt="logo" className="header-logo" />
             </div>
